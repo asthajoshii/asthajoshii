@@ -15,7 +15,6 @@
 - 🌱 Learning **React, Node.js, Python, ML**
 - 💡 Interested in building intelligent, responsive web applications
 - 📍 Based in India
-- 📫 Reach me at: **your.email@example.com**
 
 ---
 
@@ -35,36 +34,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,jupyter" />
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asthajoshii&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asthajoshii&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 📌 Featured Projects (Coming Soon)
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| Web App | Responsive web application | React, Node.js |
-| AI Project | ML model integrated into web | Python, Flask |
-| Portfolio | Personal portfolio website | HTML, CSS, JS |
-
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="https://linkedin.com/in/your-profile"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-</p>
-
----
 
 <p align="center">✨ Thanks for visiting my profile! Let's build something amazing 🚀</p>## Hi there 👋
 
